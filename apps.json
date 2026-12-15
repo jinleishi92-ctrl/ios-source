@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "液态玻璃助手",
+      "bundleIdentifier": "com.zhosix.glass",
+      "type": 1,
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T19:43:54Z",
+      "versionDescription": "液态玻璃助手 1.0.1 · SideKite 开发者 zhosix 的液态玻璃开启工具（来自 Telegram 频道）\n\n❶支持 iOS 26–27.3 正式版，为微信、QQ、淘宝、小红书、微博和 X 开启液态玻璃\n❷证书用户把 Bundle ID 改成自己证书的 Bundle ID 签名安装，ID 签用户随便都可以，打开软件一键开启\n❸包内最低系统 iOS 17.0（功能需 iOS 26 起）",
+      "subtitle": "为微信/QQ/淘宝等开启液态玻璃",
+      "localizedDescription": "液态玻璃助手 1.0.1 · SideKite 开发者 zhosix 的液态玻璃开启工具（来自 Telegram 频道）\n\n❶支持 iOS 26–27.3 正式版，为微信、QQ、淘宝、小红书、微博和 X 开启液态玻璃\n❷证书用户把 Bundle ID 改成自己证书的 Bundle ID 签名安装，ID 签用户随便都可以，打开软件一键开启\n❸包内最低系统 iOS 17.0（功能需 iOS 26 起）",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v24/LiquidGlassHelper-1.0.1.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/a1ca0b3c.png",
+      "tintColor": "56CCF2",
+      "size": 1704386,
+      "minimumOSVersion": "17.0"
+    },
+    {
       "name": "LiveContainer LP",
       "bundleIdentifier": "com.kdt.livecontainer",
       "type": 1,
