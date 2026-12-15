@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "ResSet 27",
+      "bundleIdentifier": "com.jondie.resset27",
+      "type": 1,
+      "version": "0.1.0",
+      "versionDate": "2026-12-15T07:44:35Z",
+      "versionDescription": "ResSet 27 0.1.0 · 在 iOS 27 上设置自定义显示分辨率\n\n❶基于 ResSet16、针对 hotd0g 适配的实验性分辨率更改器，开源（github.com/Jond-ie/ResSet27）\n❷⚠️ 改分辨率非常危险：频道与开发者都警告不建议尝试，仅适合胆子大、会刷机的人；有时需重启设备新分辨率才生效\n❸仅在 iPhone 17e（iOS 27.0.1）上测试，iOS 17–27 其他版本未验证；包内最低系统 iOS 17.0，包内版本号 1.0",
+      "subtitle": "iOS 27 自定义分辨率（实验性·危险）",
+      "localizedDescription": "ResSet 27 0.1.0 · 在 iOS 27 上设置自定义显示分辨率\n\n❶基于 ResSet16、针对 hotd0g 适配的实验性分辨率更改器，开源（github.com/Jond-ie/ResSet27）\n❷⚠️ 改分辨率非常危险：频道与开发者都警告不建议尝试，仅适合胆子大、会刷机的人；有时需重启设备新分辨率才生效\n❸仅在 iPhone 17e（iOS 27.0.1）上测试，iOS 17–27 其他版本未验证；包内最低系统 iOS 17.0，包内版本号 1.0",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v22/ResSet27-0.1.0.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/qt5flj8u.png",
+      "tintColor": "3B3358",
+      "size": 161911,
+      "minimumOSVersion": "17.0"
+    },
+    {
       "name": "CarTV",
       "bundleIdentifier": "com.dedlou.cartviptv",
       "type": 1,
