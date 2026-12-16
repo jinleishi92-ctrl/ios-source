@@ -8,6 +8,23 @@
  "unlockURL": "",
  "apps": [
   {
+   "name": "LCSign",
+   "bundleIdentifier": "com.huami.LoadController",
+   "type": 1,
+   "version": "1.5",
+   "versionDate": "2026-12-16T13:44:00Z",
+   "versionDescription": "LCSign 1.5 (7) · 简洁优雅的 iOS 签名工具\n\n❶1.5(7) 优化该优化的，修复该修复的\n❷含此前 1.5(4) 的 iOS 27 软件源搜索位刷新修复、「使用证书的 Bundle ID」、软件源分类筛选等更新\n❸需要 iOS 15 起步",
+   "subtitle": "iOS 签名工具：导入 IPA、签名安装",
+   "localizedDescription": "LCSign 1.5 (7) · 简洁优雅的 iOS 签名工具\n\n❶1.5(7) 优化该优化的，修复该修复的\n❷含此前 1.5(4) 的 iOS 27 软件源搜索位刷新修复、「使用证书的 Bundle ID」、软件源分类筛选等更新\n❸需要 iOS 15 起步",
+   "lock": 0,
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v26/LCSign-1.5-7.ipa",
+   "isLanZouCloud": 0,
+   "iconURL": "https://pomf2.lain.la/f/4iqgpv3x.png",
+   "tintColor": "2F80ED",
+   "size": 21645343,
+   "minimumOSVersion": "15.0"
+  },
+  {
    "name": "Facet",
    "bundleIdentifier": "com.huami.facet",
    "type": 1,
@@ -363,23 +380,6 @@
    "tintColor": "285AA0",
    "size": 62408,
    "minimumOSVersion": "17.0"
-  },
-  {
-   "name": "LCSign",
-   "bundleIdentifier": "com.huami.LoadController",
-   "type": 1,
-   "version": "1.5",
-   "versionDate": "2026-12-13T15:24:43Z",
-   "versionDescription": "LCSign 1.5 (4) · 简洁优雅的 iOS 签名工具\n\n❶1.5(4) 修复软件源放在搜索位时（iOS 27）页面没有刷新和添加按钮的问题\n❷含 1.5(3) 的「使用证书的 Bundle ID」、软件源分类筛选等更新\n❸需要 iOS 15 起步",
-   "subtitle": "iOS 签名工具：导入 IPA、签名安装",
-   "localizedDescription": "LCSign 1.5 (4) · 简洁优雅的 iOS 签名工具\n\n❶1.5(4) 修复软件源放在搜索位时（iOS 27）页面没有刷新和添加按钮的问题\n❷含 1.5(3) 的「使用证书的 Bundle ID」、软件源分类筛选等更新\n❸需要 iOS 15 起步",
-   "lock": 0,
-   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v5/LCSign-1.5-4.ipa",
-   "isLanZouCloud": 0,
-   "iconURL": "https://pomf2.lain.la/f/4iqgpv3x.png",
-   "tintColor": "2F80ED",
-   "size": 21649572,
-   "minimumOSVersion": "15.0"
   },
   {
    "name": "WCDuoGlass 微信液态",
