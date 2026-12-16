@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "BiliSail",
+      "bundleIdentifier": "dev.bilisail.bilisail",
+      "type": 1,
+      "version": "1.3.3+6",
+      "versionDate": "2026-12-16T23:44:38Z",
+      "versionDescription": "BiliSail 1.3.3+6 · 开源的 Bilibili 第三方客户端（哔帆）\n\n❶优化+更新（频道未附详细更新说明）\n❷多标签浏览、弹幕播放、离线缓存、云端历史同步；未签名 IPA，证书签名或巨魔安装",
+      "subtitle": "开源 Bilibili 第三方客户端（哔帆）",
+      "localizedDescription": "BiliSail 1.3.3+6 · 开源的 Bilibili 第三方客户端（哔帆）\n\n❶优化+更新（频道未附详细更新说明）\n❷多标签浏览、弹幕播放、离线缓存、云端历史同步；未签名 IPA，证书签名或巨魔安装",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v28/BiliSail-1.3.3-6-ios-arm64-unsigned.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/r1c32qbi.png",
+      "tintColor": "FB7299",
+      "size": 48875871,
+      "minimumOSVersion": "15.0"
+    },
+    {
       "name": "LockIPCC27",
       "bundleIdentifier": "com.fengqing.lockipcc27",
       "type": 1,
@@ -210,23 +227,6 @@
       "tintColor": "D33A31",
       "size": 4772249,
       "minimumOSVersion": "16.0"
-    },
-    {
-      "name": "BiliSail",
-      "bundleIdentifier": "dev.bilisail.bilisail",
-      "type": 1,
-      "version": "1.3.3+4",
-      "versionDate": "2026-12-15T03:45:51Z",
-      "versionDescription": "BiliSail 1.3.3+4 · 开源的 Bilibili 第三方客户端（哔帆）\n\n❶新增番剧与国创追番时间表、多维影视筛选及最近追看\n❷优化播放稳定性、HDR 自动切换、播放队列、动态与观看历史\n❸多标签浏览、弹幕播放、离线缓存、云端历史同步；未签名 IPA，证书签名或巨魔安装",
-      "subtitle": "开源 Bilibili 第三方客户端（哔帆）",
-      "localizedDescription": "BiliSail 1.3.3+4 · 开源的 Bilibili 第三方客户端（哔帆）\n\n❶新增番剧与国创追番时间表、多维影视筛选及最近追看\n❷优化播放稳定性、HDR 自动切换、播放队列、动态与观看历史\n❸多标签浏览、弹幕播放、离线缓存、云端历史同步；未签名 IPA，证书签名或巨魔安装",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v20/BiliSail-1.3.3-4-ios-arm64-unsigned.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/r1c32qbi.png",
-      "tintColor": "FB7299",
-      "size": 48806934,
-      "minimumOSVersion": "15.0"
     },
     {
       "name": "HotCards",
