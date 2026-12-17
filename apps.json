@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "WQFiles",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "type": 1,
+      "version": "0.9.74",
+      "versionDate": "2026-12-17T17:43:00Z",
+      "versionDescription": "WQFiles 0.9.74 · 开源的 iOS 无越狱文件管理工具\n\n❶可访问其他 App 的沙盒目录及共享容器，文件浏览与编辑、备份恢复、缓存清理、SQLite/Plist 编辑\n❷0.9.74 新增文件夹式搜索、子文件夹搜索、批量复制、路径智能补全和磁盘实际占用统计，并优化全屏显示及媒体播放控制\n❸开源项目 kolbicz/WQFiles；包内最低系统 iOS 15.0，证书签名安装",
+      "subtitle": "无越狱文件管理与系统数据维护",
+      "localizedDescription": "WQFiles 0.9.74 · 开源的 iOS 无越狱文件管理工具\n\n❶可访问其他 App 的沙盒目录及共享容器，文件浏览与编辑、备份恢复、缓存清理、SQLite/Plist 编辑\n❷0.9.74 新增文件夹式搜索、子文件夹搜索、批量复制、路径智能补全和磁盘实际占用统计，并优化全屏显示及媒体播放控制\n❸开源项目 kolbicz/WQFiles；包内最低系统 iOS 15.0，证书签名安装",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v34/WQFiles-0.9.74.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/ccpbtmrh.png",
+      "tintColor": "3A6EA5",
+      "size": 4032978,
+      "minimumOSVersion": "15.0"
+    },
+    {
       "name": "液态玻璃助手",
       "bundleIdentifier": "com.zhosix.glass",
       "type": 1,
@@ -74,23 +91,6 @@
       "tintColor": "5B5BD6",
       "size": 4168095,
       "minimumOSVersion": "18.0"
-    },
-    {
-      "name": "WQFiles",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "type": 1,
-      "version": "0.9.73",
-      "versionDate": "2026-12-17T03:42:37Z",
-      "versionDescription": "WQFiles 0.9.73 · 开源的 iOS 无越狱文件管理工具\n\n❶可访问其他 App 的沙盒目录及共享容器，文件浏览与编辑、备份恢复、缓存清理、SQLite/Plist 编辑\n❷0.9.73 重点升级文件浏览与批量操作，受限文件可只读查看，并补齐 iOS 27 下 hotd0g 的设置引导和访问限制说明\n❸开源项目 kolbicz/WQFiles；包内最低系统 iOS 15.0，证书签名安装",
-      "subtitle": "无越狱文件管理与系统数据维护",
-      "localizedDescription": "WQFiles 0.9.73 · 开源的 iOS 无越狱文件管理工具\n\n❶可访问其他 App 的沙盒目录及共享容器，文件浏览与编辑、备份恢复、缓存清理、SQLite/Plist 编辑\n❷0.9.73 重点升级文件浏览与批量操作，受限文件可只读查看，并补齐 iOS 27 下 hotd0g 的设置引导和访问限制说明\n❸开源项目 kolbicz/WQFiles；包内最低系统 iOS 15.0，证书签名安装",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v30/WQFiles-0.9.73.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/ccpbtmrh.png",
-      "tintColor": "3A6EA5",
-      "size": 4009125,
-      "minimumOSVersion": "15.0"
     },
     {
       "name": "CiliCili",
