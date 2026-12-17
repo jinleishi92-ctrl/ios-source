@@ -8,6 +8,23 @@
  "unlockURL": "",
  "apps": [
   {
+   "name": "Placard",
+   "bundleIdentifier": "me.ssus.placard",
+   "type": 1,
+   "version": "2.1.0",
+   "versionDate": "2026-12-17T09:43:23Z",
+   "versionDescription": "Placard 2.1.0 · 视频壁纸工具（LP 二次优化版）\n\n❶在 iOS 上浏览、创建、安装和管理 PosterBoard 壁纸，可浏览社区壁纸并导入 .tendies 软件包，用最长 12 秒的视频片段创建视频壁纸\n❷2.1.0 相对上游 frs0n/placard v2.0.3 新增 hotd0g 漏洞后端（与 worse_query 二选一，首页齿轮进入设置切换），支持导入 blobswap 的 hotd0g 令牌\n❸开源项目 LinkPass888/placard；支持 iOS/iPadOS 18.0–27.3（hotd0g 15.0–27.3，worse_query 26.0–27.2），包内最低系统 iOS 18.0，未签名包需自备证书签名",
+   "subtitle": "视频壁纸创建与 PosterBoard 壁纸管理",
+   "localizedDescription": "Placard 2.1.0 · 视频壁纸工具（LP 二次优化版）\n\n❶在 iOS 上浏览、创建、安装和管理 PosterBoard 壁纸，可浏览社区壁纸并导入 .tendies 软件包，用最长 12 秒的视频片段创建视频壁纸\n❷2.1.0 相对上游 frs0n/placard v2.0.3 新增 hotd0g 漏洞后端（与 worse_query 二选一，首页齿轮进入设置切换），支持导入 blobswap 的 hotd0g 令牌\n❸开源项目 LinkPass888/placard；支持 iOS/iPadOS 18.0–27.3（hotd0g 15.0–27.3，worse_query 26.0–27.2），包内最低系统 iOS 18.0，未签名包需自备证书签名",
+   "lock": 0,
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v31/placard-v2.1.0-unsigned.ipa",
+   "isLanZouCloud": 0,
+   "iconURL": "https://pomf2.lain.la/f/edwzfitu.png",
+   "tintColor": "5B5BD6",
+   "size": 4168095,
+   "minimumOSVersion": "18.0"
+  },
+  {
    "name": "WQFiles",
    "bundleIdentifier": "cz.kolbi.wqfiles",
    "type": 1,
