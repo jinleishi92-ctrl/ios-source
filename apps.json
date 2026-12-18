@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "直板也要玻璃",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "type": 1,
+      "version": "2.1.1",
+      "versionDate": "2026-12-18T09:43:23Z",
+      "versionDescription": "直板也要玻璃 2.1.1 · 开源液态玻璃开启工具（GPL-3.0-or-later，来自 Telegram 频道）\n\n❶为微信、QQ、X、京东、微博、淘宝、哔哩哔哩、大众点评、小红书等 App 开启液态玻璃界面\n❷最低支持 iOS 26；证书用户先复制好证书描述文件 Bundle ID，签名时改为相同的 Bundle ID 再签名安装\n❸包内最低系统 iOS 26.0，Bundle ID com.vct.glassforslabs",
+      "subtitle": "为微信/QQ/淘宝等开启液态玻璃",
+      "localizedDescription": "直板也要玻璃 2.1.1 · 开源液态玻璃开启工具（GPL-3.0-or-later，来自 Telegram 频道）\n\n❶为微信、QQ、X、京东、微博、淘宝、哔哩哔哩、大众点评、小红书等 App 开启液态玻璃界面\n❷最低支持 iOS 26；证书用户先复制好证书描述文件 Bundle ID，签名时改为相同的 Bundle ID 再签名安装\n❸包内最低系统 iOS 26.0，Bundle ID com.vct.glassforslabs",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v35/ZhiBanGlass-2.1.1.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/evuxkusc.png",
+      "tintColor": "5AC8FA",
+      "size": 7873312,
+      "minimumOSVersion": "26.0"
+    },
+    {
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "type": 1,
