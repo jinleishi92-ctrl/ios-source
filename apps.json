@@ -8,6 +8,23 @@
  "unlockURL": "",
  "apps": [
   {
+   "name": "AutoRunLite",
+   "bundleIdentifier": "wiki.qaq.autorun.lite",
+   "type": 1,
+   "version": "0.3.0",
+   "versionDate": "2026-12-19T15:43:06Z",
+   "versionDescription": "AutoRunLite 0.3.0-1 · 开源自启动工具 AutoRun 的 Lite 版（github.com/owngoal-dev/AutoRun）\n\n❶基于 hotd0g、worse_query 漏洞，支持 iOS 16.4 - 27.x 证书签名安装\n❷开机自动执行打开指定 App，后台保活 App（可配合微信自动回复/抢红包等场景）\n❸包内最低系统 iOS 16.4；巨魔版为付费版（Havoc），此为证书版 Lite",
+   "subtitle": "开机自启动与后台保活工具",
+   "localizedDescription": "AutoRunLite 0.3.0-1 · 开源自启动工具 AutoRun 的 Lite 版（github.com/owngoal-dev/AutoRun）\n\n❶基于 hotd0g、worse_query 漏洞，支持 iOS 16.4 - 27.x 证书签名安装\n❷开机自动执行打开指定 App，后台保活 App（可配合微信自动回复/抢红包等场景）\n❸包内最低系统 iOS 16.4；巨魔版为付费版（Havoc），此为证书版 Lite",
+   "lock": 0,
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v39/AutoRunLite_0.3.0-1.ipa",
+   "isLanZouCloud": 0,
+   "iconURL": "https://pomf2.lain.la/f/t4nvyoe6.png",
+   "tintColor": "5E6AD2",
+   "size": 1835036,
+   "minimumOSVersion": "16.4"
+  },
+  {
    "name": "SideKite",
    "bundleIdentifier": "com.zhosix.sidekite",
    "type": 1,
