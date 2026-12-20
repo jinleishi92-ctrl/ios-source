@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "type": 1,
+      "version": "1.0.3",
+      "versionDate": "2026-12-20T11:42:51Z",
+      "versionDescription": "3uFPSync-iOS 1.0.3 · 开源工具（github.com/soci-art/3uFPSync-iOS）\n\n集无线配对、3u 授权同步、加密 IPA 解密安装和内置回环隧道于一体，无需电脑即可在手机上安装 3uTools 下载的加密 IPA，可让已下架 App 重新装回。\n本次更新：修复阶段0连接失败 code=16（Bonjour 发现真实端口并自动重试3次）、修复内置回环误报、凭据存储与安全加固。\n注意：需自行签名并注入 FPSync.entitlements 与 FPSyncTunnel.entitlements（频道原帖附带两个 entitlements 文件）；未签名 IPA，最低 iOS 17.0。",
+      "subtitle": "无线配对+3u授权同步+加密IPA安装工具",
+      "localizedDescription": "3uFPSync-iOS 1.0.3 · 开源工具（github.com/soci-art/3uFPSync-iOS）\n\n集无线配对、3u 授权同步、加密 IPA 解密安装和内置回环隧道于一体，无需电脑即可在手机上安装 3uTools 下载的加密 IPA，可让已下架 App 重新装回。\n本次更新：修复阶段0连接失败 code=16（Bonjour 发现真实端口并自动重试3次）、修复内置回环误报、凭据存储与安全加固。\n注意：需自行签名并注入 FPSync.entitlements 与 FPSyncTunnel.entitlements（频道原帖附带两个 entitlements 文件）；未签名 IPA，最低 iOS 17.0。",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v41/3uFPSync-iOS-1.0.3-unsigned.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/rc00gwmh.png",
+      "tintColor": "0A84FF",
+      "size": 5770887,
+      "minimumOSVersion": "17.0"
+    },
+    {
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "type": 1,
