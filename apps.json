@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "SimpleLive",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "type": 1,
+      "version": "1.13.5",
+      "versionDate": "2026-12-21T23:45:00Z",
+      "versionDescription": "SimpleLive 1.13.5 · 开源直播聚合客户端（github.com/June6699/dart_simple_live）\n\n聚合虎牙、斗鱼、B站、抖音、快手等平台直播，支持 IPTV 电视直播。\n本次更新：升级关注与观看记录的批量管理、多标签分类及多维排序，支持多标签同步合并与关注报告分享；修复快手在线人数、扫码登录及虎牙会员清晰度解锁，完善多端账号同步和移动端登录体验。\n注意：未签名 IPA，需自行签名；最低 iOS 14.0。",
+      "subtitle": "虎牙/斗鱼/B站/抖音/快手直播聚合",
+      "localizedDescription": "SimpleLive 1.13.5 · 开源直播聚合客户端（github.com/June6699/dart_simple_live）\n\n聚合虎牙、斗鱼、B站、抖音、快手等平台直播，支持 IPTV 电视直播。\n本次更新：升级关注与观看记录的批量管理、多标签分类及多维排序，支持多标签同步合并与关注报告分享；修复快手在线人数、扫码登录及虎牙会员清晰度解锁，完善多端账号同步和移动端登录体验。\n注意：未签名 IPA，需自行签名；最低 iOS 14.0。",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v48/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/ho1xce8i.png",
+      "tintColor": "0A84FF",
+      "size": 35420463,
+      "minimumOSVersion": "14.0"
+    },
+    {
       "name": "3uFPSync-iOS",
       "bundleIdentifier": "com.sociart.fpsync",
       "type": 1,
