@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "iap2loc",
+      "bundleIdentifier": "io.github.d1ngtalk.iap2loc",
+      "type": 1,
+      "version": "0.2.4",
+      "versionDate": "2026-12-22T11:42:56Z",
+      "versionDescription": "iap2loc 0.2.4 · 虚拟定位工具（开源，github.com/D1ngtalk/iap2loc）\n\n支持 iOS 本机修改与跨平台连接的虚拟定位：位置停留在指定坐标，或沿路线模拟移动，用于定位应用开发、路线回放与自有设备测试。支持 iOS 16+，直接签名使用；引导提示导入私钥可略过，IPA 已内置。\n本次更新：一键刷新定位缓存、画中画操作引导及灵动岛/实时活动交互（查看定位信息、调整移动速度、暂停/恢复），新增英文支持，优化定位生效判定与动画流畅度，修复坐标系切换导致的定位偏移。\n用法：选择位置→定位→点左上角添加快捷方式“打开定位服务”；未生效就“刷新定位缓存”，按画中画提示操作。包内最低系统 iOS 16.0。",
+      "subtitle": "虚拟定位（停留坐标/路线模拟移动）",
+      "localizedDescription": "iap2loc 0.2.4 · 虚拟定位工具（开源，github.com/D1ngtalk/iap2loc）\n\n支持 iOS 本机修改与跨平台连接的虚拟定位：位置停留在指定坐标，或沿路线模拟移动，用于定位应用开发、路线回放与自有设备测试。支持 iOS 16+，直接签名使用；引导提示导入私钥可略过，IPA 已内置。\n本次更新：一键刷新定位缓存、画中画操作引导及灵动岛/实时活动交互（查看定位信息、调整移动速度、暂停/恢复），新增英文支持，优化定位生效判定与动画流畅度，修复坐标系切换导致的定位偏移。\n用法：选择位置→定位→点左上角添加快捷方式“打开定位服务”；未生效就“刷新定位缓存”，按画中画提示操作。包内最低系统 iOS 16.0。",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v52/iap2loc-0.2.4.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/545vfoi4.png",
+      "tintColor": "2F80ED",
+      "size": 4484945,
+      "minimumOSVersion": "16.0"
+    },
+    {
       "name": "Samae",
       "bundleIdentifier": "com.hitori.samae",
       "type": 1,
