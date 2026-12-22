@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "type": 1,
+      "version": "2.7",
+      "versionDate": "2026-12-22T07:43:39Z",
+      "versionDescription": "Samae 2.7 · iOS 自定义工具箱（开源，作者 Mikasa-san，github.com/Mikasa-san/Samae）\n\n自定义应用图标和主题、动态壁纸、锁屏密码主题、主屏幕预设、徽章、状态栏、隐藏系统调整与设备访问限制开关，带自动备份；和 Facet 类似，功能侧重略有不同。\n自签时 Bundle ID 需与描述文件一致，或用 SideStore / AltStore / LiveContainer 安装；无需 App Group。频道称支持 iOS 26.0–27.3RC，包内最低系统为 iOS 26.0。",
+      "subtitle": "iOS 自定义工具箱（图标/主题/状态栏）",
+      "localizedDescription": "Samae 2.7 · iOS 自定义工具箱（开源，作者 Mikasa-san，github.com/Mikasa-san/Samae）\n\n自定义应用图标和主题、动态壁纸、锁屏密码主题、主屏幕预设、徽章、状态栏、隐藏系统调整与设备访问限制开关，带自动备份；和 Facet 类似，功能侧重略有不同。\n自签时 Bundle ID 需与描述文件一致，或用 SideStore / AltStore / LiveContainer 安装；无需 App Group。频道称支持 iOS 26.0–27.3RC，包内最低系统为 iOS 26.0。",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v51/Samae-2.7.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/2pvakmiv.png",
+      "tintColor": "2F80ED",
+      "size": 8624989,
+      "minimumOSVersion": "26.0"
+    },
+    {
       "name": "液态玻璃助手",
       "bundleIdentifier": "com.zhosix.glass",
       "type": 1,
@@ -176,23 +193,6 @@
       "tintColor": "3A6EA5",
       "size": 4250537,
       "minimumOSVersion": "15.0"
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "type": 1,
-      "version": "2.6",
-      "versionDate": "2026-12-20T15:43:20Z",
-      "versionDescription": "Samae 2.6 · iOS 自定义工具箱（开源，作者 Mikasa-san，github.com/Mikasa-san/Samae）\n\n自定义应用图标和主题、动态壁纸、锁屏密码主题、主屏幕预设、徽章、状态栏、隐藏系统调整与设备访问限制开关，带自动备份；和 Facet 类似，功能侧重略有不同。\n自签时 Bundle ID 需与描述文件一致，或用 SideStore / AltStore / LiveContainer 安装；无需 App Group。频道称支持 iOS 16.0–27.3，包内最低系统为 iOS 26.0。",
-      "subtitle": "iOS 自定义工具箱（图标/主题/状态栏）",
-      "localizedDescription": "Samae 2.6 · iOS 自定义工具箱（开源，作者 Mikasa-san，github.com/Mikasa-san/Samae）\n\n自定义应用图标和主题、动态壁纸、锁屏密码主题、主屏幕预设、徽章、状态栏、隐藏系统调整与设备访问限制开关，带自动备份；和 Facet 类似，功能侧重略有不同。\n自签时 Bundle ID 需与描述文件一致，或用 SideStore / AltStore / LiveContainer 安装；无需 App Group。频道称支持 iOS 16.0–27.3，包内最低系统为 iOS 26.0。",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v43/Samae-2.6.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/2pvakmiv.png",
-      "tintColor": "2F80ED",
-      "size": 8113947,
-      "minimumOSVersion": "26.0"
     },
     {
       "name": "LockIPCC27",
