@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "液态玻璃助手",
+      "bundleIdentifier": "com.zhosix.glass",
+      "type": 1,
+      "version": "1.0.6",
+      "versionDate": "2026-12-22T05:43:00Z",
+      "versionDescription": "液态玻璃助手 1.0.6 · SideKite 开发者 zhosix 的液态玻璃开启工具（来自 Telegram 频道）\n\n❶支持 iOS 26–27.4，为微信、QQ、淘宝、小红书、微博、哔哩哔哩、TikTok、X 开启液态玻璃\n❷本次更新：新增和优化 TikTok 包名识别，增强小红书和微博稳定性\n❸证书用户把 Bundle ID 改成自己证书的 Bundle ID 签名安装，ID 签用户随便都可以，打开软件一键开启\n❹包内最低系统 iOS 17.0（功能需 iOS 26 起）\n❺开源：https://github.com/zhosix/LiquidGlassHelper",
+      "subtitle": "为微信/QQ/淘宝等开启液态玻璃",
+      "localizedDescription": "液态玻璃助手 1.0.6 · SideKite 开发者 zhosix 的液态玻璃开启工具（来自 Telegram 频道）\n\n❶支持 iOS 26–27.4，为微信、QQ、淘宝、小红书、微博、哔哩哔哩、TikTok、X 开启液态玻璃\n❷本次更新：新增和优化 TikTok 包名识别，增强小红书和微博稳定性\n❸证书用户把 Bundle ID 改成自己证书的 Bundle ID 签名安装，ID 签用户随便都可以，打开软件一键开启\n❹包内最低系统 iOS 17.0（功能需 iOS 26 起）\n❺开源：https://github.com/zhosix/LiquidGlassHelper",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v50/LiquidGlassHelper-1.0.6.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/qm9mmjv6.png",
+      "tintColor": "56CCF2",
+      "size": 1959221,
+      "minimumOSVersion": "17.0"
+    },
+    {
       "name": "PiliPlus",
       "bundleIdentifier": "com.example.piliplus",
       "type": 1,
@@ -295,23 +312,6 @@
       "tintColor": "5AC8FA",
       "size": 7873312,
       "minimumOSVersion": "26.0"
-    },
-    {
-      "name": "液态玻璃助手",
-      "bundleIdentifier": "com.zhosix.glass",
-      "type": 1,
-      "version": "1.0.3",
-      "versionDate": "2026-12-17T13:43:31Z",
-      "versionDescription": "液态玻璃助手 1.0.3 · SideKite 开发者 zhosix 的液态玻璃开启工具（来自 Telegram 频道）\n\n❶支持 iOS 26–27.4，为微信、QQ、淘宝、小红书、微博、哔哩哔哩、TikTok、X 开启液态玻璃\n❷证书用户把 Bundle ID 改成自己证书的 Bundle ID 签名安装，ID 签用户随便都可以，打开软件一键开启\n❸包内最低系统 iOS 17.0（功能需 iOS 26 起）\n❹开源：https://github.com/zhosix/LiquidGlassHelper",
-      "subtitle": "为微信/QQ/淘宝等开启液态玻璃",
-      "localizedDescription": "液态玻璃助手 1.0.3 · SideKite 开发者 zhosix 的液态玻璃开启工具（来自 Telegram 频道）\n\n❶支持 iOS 26–27.4，为微信、QQ、淘宝、小红书、微博、哔哩哔哩、TikTok、X 开启液态玻璃\n❷证书用户把 Bundle ID 改成自己证书的 Bundle ID 签名安装，ID 签用户随便都可以，打开软件一键开启\n❸包内最低系统 iOS 17.0（功能需 iOS 26 起）\n❹开源：https://github.com/zhosix/LiquidGlassHelper",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v33/LiquidGlassHelper-1.0.3.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/a1ca0b3c.png",
-      "tintColor": "56CCF2",
-      "size": 1937676,
-      "minimumOSVersion": "17.0"
     },
     {
       "name": "LockIPCC",
