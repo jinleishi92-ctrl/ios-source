@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "type": 1,
+      "version": "2.2.1+5689",
+      "versionDate": "2026-12-22T01:45:00Z",
+      "versionDescription": "PiliPlus 2.2.1+5689 · 开源的哔哩哔哩第三方客户端\n\n基于 Flutter 开发，清爽简洁，支持视频播放、弹幕、直播、番剧、动态、离线缓存及多账号管理。本次为夜版，优化+修复。未签名 IPA，证书签名或巨魔安装",
+      "subtitle": "开源哔哩哔哩第三方客户端",
+      "localizedDescription": "PiliPlus 2.2.1+5689 · 开源的哔哩哔哩第三方客户端\n\n基于 Flutter 开发，清爽简洁，支持视频播放、弹幕、直播、番剧、动态、离线缓存及多账号管理。本次为夜版，优化+修复。未签名 IPA，证书签名或巨魔安装",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v49/PiliPlus-2.2.1-5689.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/wn4nv9ha.png",
+      "tintColor": "FB7299",
+      "size": 25125360,
+      "minimumOSVersion": "15.0"
+    },
+    {
       "name": "SimpleLive",
       "bundleIdentifier": "com.xycz.simple-live",
       "type": 1,
