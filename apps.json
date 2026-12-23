@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "type": 1,
+      "version": "2.3.1",
+      "versionDate": "2026-12-23T17:45:13Z",
+      "versionDescription": "SideKite 2.3.1 · zhosix 出品的 iOS 侧载签名工具（github.com/zhosix/sidekite）\n\n❶在 iPhone 上直接签名、安装 IPA，支持证书签和 ID 签、快捷指令自动续签\n❷2.3.1 更新：新增免回环免 Wi-Fi 配对，有网就能用 ID 签（含续签、ID 签安装、高级应用管理），需配合 SideKite Pair 桌面配对助手（频道已发 1.0.7）；新增 Entitlements 权限配置；若干问题、细节与体验优化修复\n❸包内最低系统 iOS 17.0，证书签名安装",
+      "subtitle": "iOS 侧载签名与自动续签工具",
+      "localizedDescription": "SideKite 2.3.1 · zhosix 出品的 iOS 侧载签名工具（github.com/zhosix/sidekite）\n\n❶在 iPhone 上直接签名、安装 IPA，支持证书签和 ID 签、快捷指令自动续签\n❷2.3.1 更新：新增免回环免 Wi-Fi 配对，有网就能用 ID 签（含续签、ID 签安装、高级应用管理），需配合 SideKite Pair 桌面配对助手（频道已发 1.0.7）；新增 Entitlements 权限配置；若干问题、细节与体验优化修复\n❸包内最低系统 iOS 17.0，证书签名安装",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v60/SideKite_2.3.1.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/hy9x5t0k.png",
+      "tintColor": "0A84FF",
+      "size": 64217163,
+      "minimumOSVersion": "17.0"
+    },
+    {
       "name": "GestaltEdit",
       "bundleIdentifier": "me.ssus.gestaltedit1",
       "type": 1,
@@ -363,23 +380,6 @@
       "tintColor": "5E6AD2",
       "size": 1835036,
       "minimumOSVersion": "16.4"
-    },
-    {
-      "name": "SideKite",
-      "bundleIdentifier": "com.zhosix.sidekite",
-      "type": 1,
-      "version": "2.2.8",
-      "versionDate": "2026-12-19T11:44:19Z",
-      "versionDescription": "SideKite 2.2.8 · zhosix 出品的 iOS 侧载签名工具（github.com/zhosix/sidekite）\n\n❶在 iPhone 上直接签名、安装 IPA，支持快捷指令自动续签\n❷2.2.8 更新日志：一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\n❸包内最低系统 iOS 17.0，证书签名安装",
-      "subtitle": "iOS 侧载签名与自动续签工具",
-      "localizedDescription": "SideKite 2.2.8 · zhosix 出品的 iOS 侧载签名工具（github.com/zhosix/sidekite）\n\n❶在 iPhone 上直接签名、安装 IPA，支持快捷指令自动续签\n❷2.2.8 更新日志：一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\n❸包内最低系统 iOS 17.0，证书签名安装",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v38/SideKite_2.2.8.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/3nevtlup.png",
-      "tintColor": "0A84FF",
-      "size": 61747465,
-      "minimumOSVersion": "17.0"
     },
     {
       "name": "GuoDuo 第三方红果",
