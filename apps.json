@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "WQFiles",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "type": 1,
+      "version": "0.9.92",
+      "versionDate": "2026-12-24T17:43:20Z",
+      "versionDescription": "WQFiles 0.9.92 · 开源的 iOS 无越狱文件管理工具\n\n❶可访问其他 App 的沙盒目录及共享容器，文件浏览与编辑、应用数据备份恢复、缓存清理、SQLite/Plist 编辑\n❷0.9.92 新增图片/视频全屏缩放浏览、无需 ZIP 直接将文件/文件夹保存到 Files 应用，修复应用列表扫描闪烁、超长文件名移动时取消按钮被挤出屏幕等问题\n❸开源项目 kolbicz/WQFiles；频道称支持 iOS/iPadOS 16.0–27.3 RC，包内最低系统 iOS 15.0，证书签名安装",
+      "subtitle": "无越狱文件管理与系统数据维护",
+      "localizedDescription": "WQFiles 0.9.92 · 开源的 iOS 无越狱文件管理工具\n\n❶可访问其他 App 的沙盒目录及共享容器，文件浏览与编辑、应用数据备份恢复、缓存清理、SQLite/Plist 编辑\n❷0.9.92 新增图片/视频全屏缩放浏览、无需 ZIP 直接将文件/文件夹保存到 Files 应用，修复应用列表扫描闪烁、超长文件名移动时取消按钮被挤出屏幕等问题\n❸开源项目 kolbicz/WQFiles；频道称支持 iOS/iPadOS 16.0–27.3 RC，包内最低系统 iOS 15.0，证书签名安装",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v62/WQFiles-0.9.92.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/ccpbtmrh.png",
+      "tintColor": "3A6EA5",
+      "size": 4390961,
+      "minimumOSVersion": "15.0"
+    },
+    {
       "name": "IPCC守卫",
       "bundleIdentifier": "com.xiao.ipccwatch",
       "type": 1,
@@ -74,23 +91,6 @@
       "tintColor": "1F3350",
       "size": 90275,
       "minimumOSVersion": "16.0"
-    },
-    {
-      "name": "WQFiles",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "type": 1,
-      "version": "0.9.90",
-      "versionDate": "2026-12-23T07:44:04Z",
-      "versionDescription": "WQFiles 0.9.90 · 开源的 iOS 无越狱文件管理工具\n\n❶可访问其他 App 的沙盒目录及共享容器，文件浏览与编辑、应用数据备份恢复、缓存清理、SQLite/Plist 编辑\n❷0.9.90 新增磁盘空间饼图、文件夹合并导入、文本搜索和紧凑列表，增强图片及 GIF 动画预览，修复 iOS 27.2+ 部分系统目录无法访问的问题\n❸开源项目 kolbicz/WQFiles；频道称支持 iOS/iPadOS 16.0–27.3 RC，包内最低系统 iOS 15.0，证书签名安装",
-      "subtitle": "无越狱文件管理与系统数据维护",
-      "localizedDescription": "WQFiles 0.9.90 · 开源的 iOS 无越狱文件管理工具\n\n❶可访问其他 App 的沙盒目录及共享容器，文件浏览与编辑、应用数据备份恢复、缓存清理、SQLite/Plist 编辑\n❷0.9.90 新增磁盘空间饼图、文件夹合并导入、文本搜索和紧凑列表，增强图片及 GIF 动画预览，修复 iOS 27.2+ 部分系统目录无法访问的问题\n❸开源项目 kolbicz/WQFiles；频道称支持 iOS/iPadOS 16.0–27.3 RC，包内最低系统 iOS 15.0，证书签名安装",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v57/WQFiles-0.9.90.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/ccpbtmrh.png",
-      "tintColor": "3A6EA5",
-      "size": 4304521,
-      "minimumOSVersion": "15.0"
     },
     {
       "name": "LiveContainer LP",
