@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "BiliSail",
+      "bundleIdentifier": "dev.bilisail.bilisail",
+      "type": 1,
+      "version": "1.3.4+2",
+      "versionDate": "2026-12-24T21:45:09Z",
+      "versionDescription": "BiliSail 1.3.4+2 · 开源的 Bilibili 第三方客户端（哔帆）\n\n本次更新：优化播放交互与多端体验，新增助手会话列表及 Web 未读角标，支持独立访客模式、播放器双击自定义操作和预加载失败备用线路，同时改进设置界面、标签导航、消息同步、全屏适配及通话期间音频播放。\n多标签浏览、弹幕播放、离线缓存、云端历史同步；未签名 IPA，证书签名或巨魔安装",
+      "subtitle": "开源 Bilibili 第三方客户端（哔帆）",
+      "localizedDescription": "BiliSail 1.3.4+2 · 开源的 Bilibili 第三方客户端（哔帆）\n\n本次更新：优化播放交互与多端体验，新增助手会话列表及 Web 未读角标，支持独立访客模式、播放器双击自定义操作和预加载失败备用线路，同时改进设置界面、标签导航、消息同步、全屏适配及通话期间音频播放。\n多标签浏览、弹幕播放、离线缓存、云端历史同步；未签名 IPA，证书签名或巨魔安装",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v63/BiliSail-1.3.4-2-ios-arm64-unsigned.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/r1c32qbi.png",
+      "tintColor": "FB7299",
+      "size": 49080062,
+      "minimumOSVersion": "15.0"
+    },
+    {
       "name": "WQFiles",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "type": 1,
@@ -261,23 +278,6 @@
       "tintColor": "0A84FF",
       "size": 6033058,
       "minimumOSVersion": "17.0"
-    },
-    {
-      "name": "BiliSail",
-      "bundleIdentifier": "dev.bilisail.bilisail",
-      "type": 1,
-      "version": "1.3.4+1",
-      "versionDate": "2026-12-21T17:45:00Z",
-      "versionDescription": "BiliSail 1.3.4+1 · 开源的 Bilibili 第三方客户端（哔帆）\n\n本次更新：优化播放交互与多端体验，新增助手会话列表及 Web 未读角标，支持独立访客模式、播放器双击自定义操作和预加载失败备用线路，同时改进设置界面、标签导航、消息同步、全屏适配及通话期间音频播放。\n多标签浏览、弹幕播放、离线缓存、云端历史同步；未签名 IPA，证书签名或巨魔安装",
-      "subtitle": "开源 Bilibili 第三方客户端（哔帆）",
-      "localizedDescription": "BiliSail 1.3.4+1 · 开源的 Bilibili 第三方客户端（哔帆）\n\n本次更新：优化播放交互与多端体验，新增助手会话列表及 Web 未读角标，支持独立访客模式、播放器双击自定义操作和预加载失败备用线路，同时改进设置界面、标签导航、消息同步、全屏适配及通话期间音频播放。\n多标签浏览、弹幕播放、离线缓存、云端历史同步；未签名 IPA，证书签名或巨魔安装",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v47/BiliSail-1.3.4-1-ios-arm64-unsigned.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/r1c32qbi.png",
-      "tintColor": "FB7299",
-      "size": 49010905,
-      "minimumOSVersion": "15.0"
     },
     {
       "name": "DouDuo 第三方抖音",
