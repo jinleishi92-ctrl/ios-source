@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "IPCC守卫",
+      "bundleIdentifier": "com.xiao.ipccwatch",
+      "type": 1,
+      "version": "5.1.2",
+      "versionDate": "2026-12-24T11:42:11Z",
+      "versionDescription": "IPCC守卫 5.1.2 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿，发烫修复版）\n\n❶监测：双卡分别盯信号、制式、移动数据，异常通知\n❷锁定：独立5G、独立通话、免漫游、免+86，四开关默认全开，自动推荐一键锁定，也能手动选代码、美版18手动选包\n❸工具：状态栏自定义、桌面小组件、配置文件管理、诊断报告、录音提示音静音；一次只试一个包，备份后执行，恢复默认重启还原\n❹证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
+      "subtitle": "卡贴机信号监测与 IPCC 锁定",
+      "localizedDescription": "IPCC守卫 5.1.2 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿，发烫修复版）\n\n❶监测：双卡分别盯信号、制式、移动数据，异常通知\n❷锁定：独立5G、独立通话、免漫游、免+86，四开关默认全开，自动推荐一键锁定，也能手动选代码、美版18手动选包\n❸工具：状态栏自定义、桌面小组件、配置文件管理、诊断报告、录音提示音静音；一次只试一个包，备份后执行，恢复默认重启还原\n❹证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v61/IPCCGuard-5.1.2.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/qzz755dq.png",
+      "tintColor": "2F80ED",
+      "size": 4355235,
+      "minimumOSVersion": "17.0"
+    },
+    {
       "name": "SideKite",
       "bundleIdentifier": "com.zhosix.sidekite",
       "type": 1,
