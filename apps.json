@@ -8,6 +8,40 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "语音计算器",
+      "bundleIdentifier": "im.mjh.calvoice",
+      "type": 1,
+      "version": "1.1.0",
+      "versionDate": "2026-12-25T09:43:10Z",
+      "versionDescription": "语音计算器 1.1.0 · @junhongdev 开发的发声计算器\n\n更新：\n1，优化启动速度\n2，新增钢琴音效和纯音乐，可以弹钢琴了\n3，修复计算精度问题\n证书签名或巨魔安装；最低系统 iOS 15.0",
+      "subtitle": "发声计算器（junhongdev）",
+      "localizedDescription": "语音计算器 1.1.0 · @junhongdev 开发的发声计算器\n\n更新：\n1，优化启动速度\n2，新增钢琴音效和纯音乐，可以弹钢琴了\n3，修复计算精度问题\n证书签名或巨魔安装；最低系统 iOS 15.0",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v66/VoiceCalculator-1.1.0.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/66pohw6y.png",
+      "tintColor": "2F80ED",
+      "size": 3902901,
+      "minimumOSVersion": "15.0"
+    },
+    {
+      "name": "LCSign",
+      "bundleIdentifier": "com.huami.LoadController",
+      "type": 1,
+      "version": "1.6",
+      "versionDate": "2026-12-25T09:43:10Z",
+      "versionDescription": "LCSign 1.6 (4) · 简洁优雅的 iOS 签名工具\n\n更新：优化该优化的，修复该修复的\n需要 iOS 15 起步",
+      "subtitle": "iOS 签名工具：导入 IPA、签名安装",
+      "localizedDescription": "LCSign 1.6 (4) · 简洁优雅的 iOS 签名工具\n\n更新：优化该优化的，修复该修复的\n需要 iOS 15 起步",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v66/LCSign-1.6-4.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/4iqgpv3x.png",
+      "tintColor": "2F80ED",
+      "size": 24542107,
+      "minimumOSVersion": "15.0"
+    },
+    {
       "name": "Orca iOS",
       "bundleIdentifier": "com.thm.orcaios",
       "type": 1,
@@ -39,23 +73,6 @@
       "iconURL": "https://pomf2.lain.la/f/4hmdj9h1.png",
       "tintColor": "F26B1D",
       "size": 993144,
-      "minimumOSVersion": "15.0"
-    },
-    {
-      "name": "语音计算器",
-      "bundleIdentifier": "im.mjh.calvoice",
-      "type": 1,
-      "version": "1.0.0",
-      "versionDate": "2026-12-25T07:44:32Z",
-      "versionDescription": "语音计算器 1.0.0 · @junhongdev 开发的小玩意（帖内名「发声计算器」）\n带发声的计算器。证书签名或巨魔安装；最低系统 iOS 15.0",
-      "subtitle": "发声计算器（junhongdev）",
-      "localizedDescription": "语音计算器 1.0.0 · @junhongdev 开发的小玩意（帖内名「发声计算器」）\n带发声的计算器。证书签名或巨魔安装；最低系统 iOS 15.0",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v65/VoiceCalculator-1.0.0.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/66pohw6y.png",
-      "tintColor": "2F80ED",
-      "size": 1286427,
       "minimumOSVersion": "15.0"
     },
     {
@@ -567,23 +584,6 @@
       "tintColor": "FB7299",
       "size": 40195621,
       "minimumOSVersion": "17.0"
-    },
-    {
-      "name": "LCSign",
-      "bundleIdentifier": "com.huami.LoadController",
-      "type": 1,
-      "version": "1.5",
-      "versionDate": "2026-12-16T13:44:00Z",
-      "versionDescription": "LCSign 1.5 (7) · 简洁优雅的 iOS 签名工具\n\n❶1.5(7) 优化该优化的，修复该修复的\n❷含此前 1.5(4) 的 iOS 27 软件源搜索位刷新修复、「使用证书的 Bundle ID」、软件源分类筛选等更新\n❸需要 iOS 15 起步",
-      "subtitle": "iOS 签名工具：导入 IPA、签名安装",
-      "localizedDescription": "LCSign 1.5 (7) · 简洁优雅的 iOS 签名工具\n\n❶1.5(7) 优化该优化的，修复该修复的\n❷含此前 1.5(4) 的 iOS 27 软件源搜索位刷新修复、「使用证书的 Bundle ID」、软件源分类筛选等更新\n❸需要 iOS 15 起步",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v26/LCSign-1.5-7.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/4iqgpv3x.png",
-      "tintColor": "2F80ED",
-      "size": 21645343,
-      "minimumOSVersion": "15.0"
     },
     {
       "name": "BattLab",
