@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "type": 1,
+      "version": "1.8.0",
+      "versionDate": "2026-12-25T11:44:27Z",
+      "versionDescription": "MiniWatts 1.8.0 · 充电信息（开源，github.com/ResistanceTo/MiniWatts）\n\n❶基于 Apple 私有 API 读取设备电源管理传感器，显示电池与充电信息，还能检测苹果原装充电头信息\n❷1.8.0 更新：新增电池健康档案与 CSV 导出、AVS 可调电压识别及实时功率显示，适配 iPhone Duo 折叠屏，优化充电协议和电池容量估算\n❸最低系统 iOS 17.0，支持证书签名",
+      "subtitle": "充电信息与电池传感器，检测原装充电头",
+      "localizedDescription": "MiniWatts 1.8.0 · 充电信息（开源，github.com/ResistanceTo/MiniWatts）\n\n❶基于 Apple 私有 API 读取设备电源管理传感器，显示电池与充电信息，还能检测苹果原装充电头信息\n❷1.8.0 更新：新增电池健康档案与 CSV 导出、AVS 可调电压识别及实时功率显示，适配 iPhone Duo 折叠屏，优化充电协议和电池容量估算\n❸最低系统 iOS 17.0，支持证书签名",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v67/MiniWatts-1.8.0.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/vowmtp2l.png",
+      "tintColor": "34C759",
+      "size": 3533319,
+      "minimumOSVersion": "17.0"
+    },
+    {
       "name": "语音计算器",
       "bundleIdentifier": "im.mjh.calvoice",
       "type": 1,
@@ -533,23 +550,6 @@
       "tintColor": "2F80ED",
       "size": 3682826,
       "minimumOSVersion": "15.6"
-    },
-    {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "type": 1,
-      "version": "1.7.1",
-      "versionDate": "2026-12-17T11:46:14Z",
-      "versionDescription": "MiniWatts 1.7.1 · 充电信息（开源，github.com/ResistanceTo/MiniWatts）\n\n❶基于 Apple 私有 API 读取设备电源管理传感器，显示电池与充电信息，还能检测苹果原装充电头信息\n❷1.7.1 修复：设置→电池能量改数字输入框（保留两位小数，范围 1–100 Wh，iPad 也能填），不用再按 0.1 Wh 一下下点\n❸最低系统 iOS 17.0，支持证书签名",
-      "subtitle": "充电信息与电池传感器，检测原装充电头",
-      "localizedDescription": "MiniWatts 1.7.1 · 充电信息（开源，github.com/ResistanceTo/MiniWatts）\n\n❶基于 Apple 私有 API 读取设备电源管理传感器，显示电池与充电信息，还能检测苹果原装充电头信息\n❷1.7.1 修复：设置→电池能量改数字输入框（保留两位小数，范围 1–100 Wh，iPad 也能填），不用再按 0.1 Wh 一下下点\n❸最低系统 iOS 17.0，支持证书签名",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v32/MiniWatts-v1.7.1.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/vowmtp2l.png",
-      "tintColor": "34C759",
-      "size": 3381818,
-      "minimumOSVersion": "17.0"
     },
     {
       "name": "Placard",
