@@ -8,6 +8,23 @@
  "unlockURL": "",
  "apps": [
   {
+   "name": "IPCC守卫",
+   "bundleIdentifier": "com.xiao.ipccwatch",
+   "type": 1,
+   "version": "5.2.2",
+   "versionDate": "2026-12-26T11:43:15Z",
+   "versionDescription": "IPCC守卫 5.2.2 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿）\n\n❶本次更新：免漫游、免+86 新增 D 组尝试方法，A/B/C 没生效再试 D 组，多种选择\n❷5.2.1：IMS 三项补齐，锁完能打电话；公告乱弹修复；双卡同代码 QPE 锁全\n❸监测：双卡分别盯信号、制式、移动数据，异常通知；锁定：独立5G、独立通话、免漫游、免+86；工具：状态栏自定义、桌面小组件、配置文件管理、诊断报告\n❹支持 iOS 26–27.4，证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
+   "subtitle": "卡贴机信号监测与 IPCC 锁定",
+   "localizedDescription": "IPCC守卫 5.2.2 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿）\n\n❶本次更新：免漫游、免+86 新增 D 组尝试方法，A/B/C 没生效再试 D 组，多种选择\n❷5.2.1：IMS 三项补齐，锁完能打电话；公告乱弹修复；双卡同代码 QPE 锁全\n❸监测：双卡分别盯信号、制式、移动数据，异常通知；锁定：独立5G、独立通话、免漫游、免+86；工具：状态栏自定义、桌面小组件、配置文件管理、诊断报告\n❹支持 iOS 26–27.4，证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
+   "lock": 0,
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v69/IPCCGuard-5.2.2.ipa",
+   "isLanZouCloud": 0,
+   "iconURL": "https://pomf2.lain.la/f/qzz755dq.png",
+   "tintColor": "2F80ED",
+   "size": 4638153,
+   "minimumOSVersion": "17.0"
+  },
+  {
    "name": "猫窝 Meow",
    "bundleIdentifier": "com.meow.player.ios",
    "type": 1,
@@ -108,23 +125,6 @@
    "tintColor": "F26B1D",
    "size": 993144,
    "minimumOSVersion": "15.0"
-  },
-  {
-   "name": "IPCC守卫",
-   "bundleIdentifier": "com.xiao.ipccwatch",
-   "type": 1,
-   "version": "5.2.0",
-   "versionDate": "2026-12-25T05:45:13Z",
-   "versionDescription": "IPCC守卫 5.2.0 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿）\n\n❶本次更新：全新极简界面，底部五按钮（工作台/独立5G/工具/日志/设置），绿、白、粉三套主题；独立5G页面简化\n❷超雪 QPE 卡贴兼容优化，修复 IMS 配置覆盖导致不能打电话的问题；双指向不一致提醒、卡贴伪装形态识别、免+86 新增 B 组尝试方法\n❸监测：双卡分别盯信号、制式、移动数据，异常通知；锁定：独立5G、独立通话、免漫游、免+86\n❹支持 iOS 26–27.4，证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
-   "subtitle": "卡贴机信号监测与 IPCC 锁定",
-   "localizedDescription": "IPCC守卫 5.2.0 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿）\n\n❶本次更新：全新极简界面，底部五按钮（工作台/独立5G/工具/日志/设置），绿、白、粉三套主题；独立5G页面简化\n❷超雪 QPE 卡贴兼容优化，修复 IMS 配置覆盖导致不能打电话的问题；双指向不一致提醒、卡贴伪装形态识别、免+86 新增 B 组尝试方法\n❸监测：双卡分别盯信号、制式、移动数据，异常通知；锁定：独立5G、独立通话、免漫游、免+86\n❹支持 iOS 26–27.4，证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
-   "lock": 0,
-   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v64/IPCCGuard-5.2.0.ipa",
-   "isLanZouCloud": 0,
-   "iconURL": "https://pomf2.lain.la/f/qzz755dq.png",
-   "tintColor": "2F80ED",
-   "size": 4602427,
-   "minimumOSVersion": "17.0"
   },
   {
    "name": "BiliSail",
