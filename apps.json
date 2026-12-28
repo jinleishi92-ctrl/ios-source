@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "红果果 第三方红果",
+      "bundleIdentifier": "com.kapul.hongguo",
+      "type": 1,
+      "version": "1.3.81",
+      "versionDate": "2026-12-28T23:44:00Z",
+      "versionDescription": "红果果 1.3.81 (115) · iOS 26 液态玻璃风格的红果短剧第三方客户端（群友 @zzll233 制作，github.com/a54731037/hongguo-ios-releases）\n\n❶功能：发现、分区、刷剧、搜索、播放、收藏与历史，从找剧到看剧一条线\n❷本次更新：更换全新应用图标（橙红渐变果子，支持深色与着色外观）；登录状态下观看时长写入账号真实整集时长与实际观看累计时长，进入「我的」时刷新；未登录时使用本机实际观看时长，跟随 iCloud 同步并多设备合并，登录后不再叠加本地时长；保持原有功能与页面布局不变\n❸未签名 IPA，证书签名安装；包内最低系统 iOS 17.0",
+      "subtitle": "液态玻璃风格红果短剧第三方客户端",
+      "localizedDescription": "红果果 1.3.81 (115) · iOS 26 液态玻璃风格的红果短剧第三方客户端（群友 @zzll233 制作，github.com/a54731037/hongguo-ios-releases）\n\n❶功能：发现、分区、刷剧、搜索、播放、收藏与历史，从找剧到看剧一条线\n❷本次更新：更换全新应用图标（橙红渐变果子，支持深色与着色外观）；登录状态下观看时长写入账号真实整集时长与实际观看累计时长，进入「我的」时刷新；未登录时使用本机实际观看时长，跟随 iCloud 同步并多设备合并，登录后不再叠加本地时长；保持原有功能与页面布局不变\n❸未签名 IPA，证书签名安装；包内最低系统 iOS 17.0",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v81/Hongguo-1.3.81-115-unsigned.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v81/hongguo-icon.png",
+      "tintColor": "FF5A2A",
+      "size": 11162793,
+      "minimumOSVersion": "17.0"
+    },
+    {
       "name": "3uFPSync-iOS",
       "bundleIdentifier": "com.sociart.fpsync",
       "type": 1,
