@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "Awe",
+      "bundleIdentifier": "com.huami.awe",
+      "type": 1,
+      "version": "1.1.0",
+      "versionDate": "2026-12-28T05:43:33Z",
+      "versionDescription": "Awe 1.1.0 · 开源的第三方抖音客户端（huami1314/Awe），适配 iPhone Duo 与普通 iPhone，最低 iOS 26.0\n\n❶功能：视频流（推荐/关注/同城/直播，左右滑切换，可排序、可隐藏）、弹幕、倍速、清晰度，长按加速可左右换挡、下滑锁定；双指放大清屏，返回桌面转画中画；听抖音（视频流/搜索结果当歌单播放，锁屏切换、定时停止）；评论、回复、表情、配图、@，点赞、收藏、火花、私信、分享多选；折叠屏外屏/内屏/半折分别适配布局\n❷1.1.0 更新：修复戴耳机看视频的回音；倍速锁定后可恢复正常速度；弹幕可自选颜色（随机色/彩虹色）、调显示行数；数据流和作者主页可手动刷新；主页作品显示点赞数并标出刚看过的；私信显示对方头像\n❸未签名 IPA，证书签名安装",
+      "subtitle": "开源第三方抖音客户端（iOS 26+）",
+      "localizedDescription": "Awe 1.1.0 · 开源的第三方抖音客户端（huami1314/Awe），适配 iPhone Duo 与普通 iPhone，最低 iOS 26.0\n\n❶功能：视频流（推荐/关注/同城/直播，左右滑切换，可排序、可隐藏）、弹幕、倍速、清晰度，长按加速可左右换挡、下滑锁定；双指放大清屏，返回桌面转画中画；听抖音（视频流/搜索结果当歌单播放，锁屏切换、定时停止）；评论、回复、表情、配图、@，点赞、收藏、火花、私信、分享多选；折叠屏外屏/内屏/半折分别适配布局\n❷1.1.0 更新：修复戴耳机看视频的回音；倍速锁定后可恢复正常速度；弹幕可自选颜色（随机色/彩虹色）、调显示行数；数据流和作者主页可手动刷新；主页作品显示点赞数并标出刚看过的；私信显示对方头像\n❸未签名 IPA，证书签名安装",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v77/Awe_1.1.0.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/irzfe475.png",
+      "tintColor": "000000",
+      "size": 8134554,
+      "minimumOSVersion": "26.0"
+    },
+    {
       "name": "Cyanide",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "type": 1,
