@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "type": 1,
+      "version": "1.0.9",
+      "versionDate": "2026-12-28T17:43:01Z",
+      "versionDescription": "3uFPSync-iOS 1.0.9 · 开源工具（github.com/soci-art/3uFPSync-iOS）\n\n支持 iOS 15+ 的手机端 IPA 安装工具，无需电脑和重新自签即可安装 App Store 下架应用，支持 3u 加密 IPA 解密安装及内置、外置 VPN 回环。\n本次更新：修复上传安装包中途卡住（常见于进度 80% 附近）的问题；修复取消安装时显示「写入失败」的问题，改为「已取消」；修复连接已断开时 staging 清理误报「文件已由系统清理」的问题。\n注意：未签名 IPA，需自行签名并注入相应 entitlements；最低 iOS 15.0。",
+      "subtitle": "无线配对+3u授权同步+加密IPA安装工具",
+      "localizedDescription": "3uFPSync-iOS 1.0.9 · 开源工具（github.com/soci-art/3uFPSync-iOS）\n\n支持 iOS 15+ 的手机端 IPA 安装工具，无需电脑和重新自签即可安装 App Store 下架应用，支持 3u 加密 IPA 解密安装及内置、外置 VPN 回环。\n本次更新：修复上传安装包中途卡住（常见于进度 80% 附近）的问题；修复取消安装时显示「写入失败」的问题，改为「已取消」；修复连接已断开时 staging 清理误报「文件已由系统清理」的问题。\n注意：未签名 IPA，需自行签名并注入相应 entitlements；最低 iOS 15.0。",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v80/3uFPSync-iOS-1.0.9-unsigned.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/rc00gwmh.png",
+      "tintColor": "0A84FF",
+      "size": 9883592,
+      "minimumOSVersion": "15.0"
+    },
+    {
       "name": "Awe",
       "bundleIdentifier": "com.huami.awe",
       "type": 1,
@@ -23,23 +40,6 @@
       "tintColor": "000000",
       "size": 8308533,
       "minimumOSVersion": "26.0"
-    },
-    {
-      "name": "3uFPSync-iOS",
-      "bundleIdentifier": "com.sociart.fpsync",
-      "type": 1,
-      "version": "1.0.8",
-      "versionDate": "2026-12-28T13:46:10Z",
-      "versionDescription": "3uFPSync-iOS 1.0.8 · 开源工具（github.com/soci-art/3uFPSync-iOS）\n\n支持 iOS 17+ 的手机端 IPA 安装工具，无需电脑和重新自签即可安装 App Store 下架应用，支持 3u 加密 IPA 解密安装及内置、外置 VPN 回环。\n本次更新：新增 3uTools（c1f2）与 i4（a775）双授权及互转、iOS 15/16 classic 回环安装支持，同时保留 iOS 17+ 的 RSD 路径并加强进度日志和 Keychain 凭证保护；aid 路线已移除，内置回环需 NetworkExtension 权限。\n注意：未签名 IPA，需自行签名并注入相应 entitlements；最低 iOS 15.0。",
-      "subtitle": "无线配对+3u授权同步+加密IPA安装工具",
-      "localizedDescription": "3uFPSync-iOS 1.0.8 · 开源工具（github.com/soci-art/3uFPSync-iOS）\n\n支持 iOS 17+ 的手机端 IPA 安装工具，无需电脑和重新自签即可安装 App Store 下架应用，支持 3u 加密 IPA 解密安装及内置、外置 VPN 回环。\n本次更新：新增 3uTools（c1f2）与 i4（a775）双授权及互转、iOS 15/16 classic 回环安装支持，同时保留 iOS 17+ 的 RSD 路径并加强进度日志和 Keychain 凭证保护；aid 路线已移除，内置回环需 NetworkExtension 权限。\n注意：未签名 IPA，需自行签名并注入相应 entitlements；最低 iOS 15.0。",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v79/3uFPSync-iOS-1.0.8-unsigned.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/rc00gwmh.png",
-      "tintColor": "0A84FF",
-      "size": 10494332,
-      "minimumOSVersion": "15.0"
     },
     {
       "name": "GuoDuo 第三方红果",
