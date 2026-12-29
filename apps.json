@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "全局字体",
+      "bundleIdentifier": "com.baiy.Fonts",
+      "type": 1,
+      "version": "1.1.0",
+      "versionDate": "2026-12-29T05:45:32Z",
+      "versionDescription": "全局字体 1.1.0 · iOS 全局字体更换工具（来自公众号「白衣的美化」，秋名山频道转发，标注 #ios27）\n\n❶功能：更换系统全局字体，喜欢折腾字体的自行测试\n❷包内含 Cyanide 等开源组件许可证与内核相关库，属系统级修改工具；包内最低系统 iOS 16.0，证书签名安装\n⚠️ 换字体有风险，可能导致系统异常，自行承担；未真机验证",
+      "subtitle": "iOS 全局字体更换工具",
+      "localizedDescription": "全局字体 1.1.0 · iOS 全局字体更换工具（来自公众号「白衣的美化」，秋名山频道转发，标注 #ios27）\n\n❶功能：更换系统全局字体，喜欢折腾字体的自行测试\n❷包内含 Cyanide 等开源组件许可证与内核相关库，属系统级修改工具；包内最低系统 iOS 16.0，证书签名安装\n⚠️ 换字体有风险，可能导致系统异常，自行承担；未真机验证",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v84/Font-1.1.0.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/rbyupswk.png",
+      "tintColor": "333333",
+      "size": 9657417,
+      "minimumOSVersion": "16.0"
+    },
+    {
       "name": "Cyanide",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "type": 1,
