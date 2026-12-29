@@ -8,6 +8,40 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "type": 1,
+      "version": "2.0.7-beta5",
+      "versionDate": "2026-12-29T03:44:10Z",
+      "versionDescription": "Cyanide 2.0.7-beta5（Terminus Beta 5）· 基于 Terminus 内核漏洞的 iOS 系统定制工具（开源 kolbicz/Cyanide-terminus）\n\n❶本版更新：核心换成更新版 Terminus，运行明显加快；新增确认支持 iPhone 11 Pro／iOS 27.2.1，另有多组 iPhone 12–18 机型与系统组合已确认或开放测试，但机型和 build 必须完全匹配\n❷新增隐藏 Dock 背景、隐藏主屏幕页点、移除系统更新提示、视差关闭、AirDrop 取消 10 分钟限制；增加 tweak 队列设置，并改善队列单项应用和取消操作\n❸功能：Dock 图标数量、主屏幕列/行、隐藏图标标签、禁用资源库与图标飞入动画、双击锁定、禁用系统更新、状态栏温度、Powercuff 模拟热压力等\n❹支持 iOS 17.0–18.7.1、26.0–26.0.1、27.0–27.2.1（Terminus），不支持 27.3+；包内最低系统 iOS 16.0，证书签名安装\n⚠️ 测试版，部分功能无法使用，可能存在未知 bug；内核漏洞工具，使用有风险，自行承担",
+      "subtitle": "Terminus 内核漏洞系统定制工具",
+      "localizedDescription": "Cyanide 2.0.7-beta5（Terminus Beta 5）· 基于 Terminus 内核漏洞的 iOS 系统定制工具（开源 kolbicz/Cyanide-terminus）\n\n❶本版更新：核心换成更新版 Terminus，运行明显加快；新增确认支持 iPhone 11 Pro／iOS 27.2.1，另有多组 iPhone 12–18 机型与系统组合已确认或开放测试，但机型和 build 必须完全匹配\n❷新增隐藏 Dock 背景、隐藏主屏幕页点、移除系统更新提示、视差关闭、AirDrop 取消 10 分钟限制；增加 tweak 队列设置，并改善队列单项应用和取消操作\n❸功能：Dock 图标数量、主屏幕列/行、隐藏图标标签、禁用资源库与图标飞入动画、双击锁定、禁用系统更新、状态栏温度、Powercuff 模拟热压力等\n❹支持 iOS 17.0–18.7.1、26.0–26.0.1、27.0–27.2.1（Terminus），不支持 27.3+；包内最低系统 iOS 16.0，证书签名安装\n⚠️ 测试版，部分功能无法使用，可能存在未知 bug；内核漏洞工具，使用有风险，自行承担",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v83/Cyanide-2.0.7-beta5.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/8u1sr1rx.png",
+      "tintColor": "00B8C4",
+      "size": 7926962,
+      "minimumOSVersion": "16.0"
+    },
+    {
+      "name": "CiliCili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "type": 1,
+      "version": "2.3.1",
+      "versionDate": "2026-12-29T03:44:00Z",
+      "versionDescription": "CiliCili 2.3.1 · SwiftUI 开发的哔哩哔哩第三方客户端，要求 iOS 26.1+\n\n❶本版更新：新增联合投稿 UP 主独立关注、动态转发与删除、全局视频播放模式及返回应用自动续播，并优化下拉刷新、播放页 UI、点播加载和横屏画面对齐\n❷首页推荐、搜索、UP 主空间、视频详情和相关推荐，动态页支持图文／视频／转发动态，视频详情含评论、弹幕、点赞、投币、收藏、分享\n❸基于 AVPlayer 的 HLS Bridge 播放链路，面向 iOS 26+ 优化 HEVC 硬件解码；支持弹幕开关与样式、关键词过滤、图片大图预览和组图切换；二维码／Web 登录，登录态存本机 Keychain\n❹未签名 IPA，证书签名或巨魔安装",
+      "subtitle": "SwiftUI 哔哩哔哩第三方客户端（iOS 26.1+）",
+      "localizedDescription": "CiliCili 2.3.1 · SwiftUI 开发的哔哩哔哩第三方客户端，要求 iOS 26.1+\n\n❶本版更新：新增联合投稿 UP 主独立关注、动态转发与删除、全局视频播放模式及返回应用自动续播，并优化下拉刷新、播放页 UI、点播加载和横屏画面对齐\n❷首页推荐、搜索、UP 主空间、视频详情和相关推荐，动态页支持图文／视频／转发动态，视频详情含评论、弹幕、点赞、投币、收藏、分享\n❸基于 AVPlayer 的 HLS Bridge 播放链路，面向 iOS 26+ 优化 HEVC 硬件解码；支持弹幕开关与样式、关键词过滤、图片大图预览和组图切换；二维码／Web 登录，登录态存本机 Keychain\n❹未签名 IPA，证书签名或巨魔安装",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v83/cilicili-2.3.1.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/tdbzxl68.png",
+      "tintColor": "FB7299",
+      "size": 27333358,
+      "minimumOSVersion": "26.1"
+    },
+    {
       "name": "PiliPlus",
       "bundleIdentifier": "com.example.piliplus",
       "type": 1,
@@ -125,23 +159,6 @@
       "tintColor": "2F80ED",
       "size": 5648227,
       "minimumOSVersion": "17.0"
-    },
-    {
-      "name": "Cyanide",
-      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-      "type": 1,
-      "version": "2.0.2-beta3",
-      "versionDate": "2026-12-28T03:43:29Z",
-      "versionDescription": "Cyanide 2.0.2-beta3（Terminus Beta 3）· 基于 Terminus 内核漏洞的 iOS 系统定制工具（开源 kolbicz/Cyanide-terminus）\n\n❶功能：Dock 图标数量、主屏幕列/行、隐藏图标标签、禁用资源库与图标飞入动画、双击锁定、禁用系统更新、状态栏温度、Powercuff 模拟热压力等\n❷Beta 3 更新：修复了可能导致运行中重启的问题、扩大 iOS 27 机型支持并恢复 4 项文件工具；目前只有 iPhone 17 Pro Max／iOS 27.0.1 确认能应用 tweak，其他机型仍属未验证测试，可能崩溃或重启\n❸支持 iOS 17.0–18.7.1、26.0–26.0.1、27.0–27.2.1（Terminus），不支持 27.3+；包内最低系统 iOS 16.0，证书签名安装\n⚠️ 测试版，内核漏洞工具，使用有风险，自行承担",
-      "subtitle": "Terminus 内核漏洞系统定制工具",
-      "localizedDescription": "Cyanide 2.0.2-beta3（Terminus Beta 3）· 基于 Terminus 内核漏洞的 iOS 系统定制工具（开源 kolbicz/Cyanide-terminus）\n\n❶功能：Dock 图标数量、主屏幕列/行、隐藏图标标签、禁用资源库与图标飞入动画、双击锁定、禁用系统更新、状态栏温度、Powercuff 模拟热压力等\n❷Beta 3 更新：修复了可能导致运行中重启的问题、扩大 iOS 27 机型支持并恢复 4 项文件工具；目前只有 iPhone 17 Pro Max／iOS 27.0.1 确认能应用 tweak，其他机型仍属未验证测试，可能崩溃或重启\n❸支持 iOS 17.0–18.7.1、26.0–26.0.1、27.0–27.2.1（Terminus），不支持 27.3+；包内最低系统 iOS 16.0，证书签名安装\n⚠️ 测试版，内核漏洞工具，使用有风险，自行承担",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v76/Cyanide-2.0.2-beta3.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/8u1sr1rx.png",
-      "tintColor": "00B8C4",
-      "size": 7785199,
-      "minimumOSVersion": "16.0"
     },
     {
       "name": "lara-f2",
@@ -533,23 +550,6 @@
       "tintColor": "0A84FF",
       "size": 35420463,
       "minimumOSVersion": "14.0"
-    },
-    {
-      "name": "CiliCili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "type": 1,
-      "version": "2.2.3",
-      "versionDate": "2026-12-21T11:43:44Z",
-      "versionDescription": "CiliCili 2.2.3 · SwiftUI 开发的哔哩哔哩第三方客户端，要求 iOS 26.1+\n\n❶本版在 v2.2.2（Build 1023）基础上聚焦 点播与直播全链路加载提速、合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复\n❷个人空间「投稿」分类查看、每日必看性能与体验精修，累计合入 Build 1024–1040 共 17 个迭代构建\n❸首页推荐、搜索、UP 主空间、动态、弹幕等；二维码/Web 登录，登录态存本机 Keychain；未签名 IPA，证书签名或巨魔安装",
-      "subtitle": "SwiftUI 哔哩哔哩第三方客户端（iOS 26.1+）",
-      "localizedDescription": "CiliCili 2.2.3 · SwiftUI 开发的哔哩哔哩第三方客户端，要求 iOS 26.1+\n\n❶本版在 v2.2.2（Build 1023）基础上聚焦 点播与直播全链路加载提速、合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复\n❷个人空间「投稿」分类查看、每日必看性能与体验精修，累计合入 Build 1024–1040 共 17 个迭代构建\n❸首页推荐、搜索、UP 主空间、动态、弹幕等；二维码/Web 登录，登录态存本机 Keychain；未签名 IPA，证书签名或巨魔安装",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v45/cilicili-2.2.3.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/tdbzxl68.png",
-      "tintColor": "FB7299",
-      "size": 25320689,
-      "minimumOSVersion": "26.1"
     },
     {
       "name": "Facet",
