@@ -8,6 +8,40 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "IPCC守卫",
+      "bundleIdentifier": "com.xiao.ipccwatch",
+      "type": 1,
+      "version": "5.4.4",
+      "versionDate": "2026-12-29T13:44:10Z",
+      "versionDescription": "IPCC守卫 5.4.4 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿）\n\n❶5.4.4 更新：残留深清补全（五链接本身、_ID-/CarrierDefault 断链、陈旧包和 Overlay 全扫，全写入路径接深清）；路线顺序改独立5G / 基带写入 / 运营商5GA助手；贾维斯复核四处加固（声明不作强证据、合法不一致对称面、待补链真补链、深清防串卡）；关首次安装载体弹窗；GID 变体假身份 Overlay 白名单保护，深清删前解锁预检，回滚不再连环失败\n❷监测：双卡分别盯信号、制式、移动数据，异常通知；锁定：独立5G、独立通话、免漫游、免+86，四开关默认全开，自动推荐一键锁定，也能手动选代码、美版18手动选包；工具：状态栏自定义、桌面小组件、配置文件管理、诊断报告、录音提示音静音\n❸支持 iOS 26–27.4，证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
+      "subtitle": "卡贴机信号监测与 IPCC 锁定",
+      "localizedDescription": "IPCC守卫 5.4.4 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿）\n\n❶5.4.4 更新：残留深清补全（五链接本身、_ID-/CarrierDefault 断链、陈旧包和 Overlay 全扫，全写入路径接深清）；路线顺序改独立5G / 基带写入 / 运营商5GA助手；贾维斯复核四处加固（声明不作强证据、合法不一致对称面、待补链真补链、深清防串卡）；关首次安装载体弹窗；GID 变体假身份 Overlay 白名单保护，深清删前解锁预检，回滚不再连环失败\n❷监测：双卡分别盯信号、制式、移动数据，异常通知；锁定：独立5G、独立通话、免漫游、免+86，四开关默认全开，自动推荐一键锁定，也能手动选代码、美版18手动选包；工具：状态栏自定义、桌面小组件、配置文件管理、诊断报告、录音提示音静音\n❸支持 iOS 26–27.4，证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v88/IPCCWatch-5.4.4.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/qzz755dq.png",
+      "tintColor": "2F80ED",
+      "size": 6123099,
+      "minimumOSVersion": "17.0"
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "type": 1,
+      "version": "0.4.3",
+      "versionDate": "2026-12-29T13:44:00Z",
+      "versionDescription": "Facet 0.4.3 · iPhone 系统自定义工具（huamidev，开源 huami1314/Facet）\n\n❶本次更新：修复更多机型初始化、文件访问、点「应用」失败/闪退；新增状态栏时间秒数实时跳动（时间格式含秒时每秒刷新）；导入字体自动选目标（中文字体自动选「中文」）；自定义路径替换（高级，可替换任意系统字体路径）；桌面整理按图标颜色排序；其它稳定性修复\n❷功能：钱包卡面、状态栏覆盖、全局偏好开关、通话录音提示音静音等\n❸频道标注支持 iOS 27.0–27.2.1（老哥 27.3.1 未必可用，谨慎）；包内最低系统 iOS 16.0。CH/A 出现 network error：重启手机、开关一次 VPN、给 App 网络权限。签名时 Bundle ID 须与描述文件一致，或用 SideStore / AltStore / LiveContainer 安装",
+      "subtitle": "钱包卡面、状态栏覆盖、系统偏好",
+      "localizedDescription": "Facet 0.4.3 · iPhone 系统自定义工具（huamidev，开源 huami1314/Facet）\n\n❶本次更新：修复更多机型初始化、文件访问、点「应用」失败/闪退；新增状态栏时间秒数实时跳动（时间格式含秒时每秒刷新）；导入字体自动选目标（中文字体自动选「中文」）；自定义路径替换（高级，可替换任意系统字体路径）；桌面整理按图标颜色排序；其它稳定性修复\n❷功能：钱包卡面、状态栏覆盖、全局偏好开关、通话录音提示音静音等\n❸频道标注支持 iOS 27.0–27.2.1（老哥 27.3.1 未必可用，谨慎）；包内最低系统 iOS 16.0。CH/A 出现 network error：重启手机、开关一次 VPN、给 App 网络权限。签名时 Bundle ID 须与描述文件一致，或用 SideStore / AltStore / LiveContainer 安装",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v88/Facet_0.4.3.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/bblg99oq.png",
+      "tintColor": "183327",
+      "size": 4102909,
+      "minimumOSVersion": "16.0"
+    },
+    {
       "name": "MitmCat",
       "bundleIdentifier": "sb.moe.mitmcat",
       "type": 1,
@@ -57,23 +91,6 @@
       "tintColor": "0A84FF",
       "size": 21285184,
       "minimumOSVersion": "15.0"
-    },
-    {
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
-      "type": 1,
-      "version": "0.4.0",
-      "versionDate": "2026-12-29T07:44:10Z",
-      "versionDescription": "Facet 0.4.0 · iPhone 系统自定义工具（huamidev，开源 huami1314/Facet）\n\n❶新增真·应用图标：真正替换 App 主屏图标，浅色/深色可分别设置，自动备份、一键还原；iOS 26 分层图标的 App 可能不支持\n❷新增微信输入法皮肤：自定义键盘配色、替换按键与工具栏图标，支持导入 .zip 皮肤包，浅色/深色分别配置\n❸新增系统字体替换（适配 iOS 27）、SpringBoard 定制（状态栏时间格式、隐藏图标名、Dock 列数、主屏网格、网格多任务等）与隐藏设置项\n❹频道标注支持 iOS 27.0–27.2.1（老哥 27.3.1 未必可用，谨慎）；包内最低系统 iOS 16.0。CH/A 出现 network error：重启手机、开关一次 VPN、给 App 网络权限。签名时 Bundle ID 须与描述文件一致",
-      "subtitle": "钱包卡面、状态栏覆盖、系统偏好",
-      "localizedDescription": "Facet 0.4.0 · iPhone 系统自定义工具（huamidev，开源 huami1314/Facet）\n\n❶新增真·应用图标：真正替换 App 主屏图标，浅色/深色可分别设置，自动备份、一键还原；iOS 26 分层图标的 App 可能不支持\n❷新增微信输入法皮肤：自定义键盘配色、替换按键与工具栏图标，支持导入 .zip 皮肤包，浅色/深色分别配置\n❸新增系统字体替换（适配 iOS 27）、SpringBoard 定制（状态栏时间格式、隐藏图标名、Dock 列数、主屏网格、网格多任务等）与隐藏设置项\n❹频道标注支持 iOS 27.0–27.2.1（老哥 27.3.1 未必可用，谨慎）；包内最低系统 iOS 16.0。CH/A 出现 network error：重启手机、开关一次 VPN、给 App 网络权限。签名时 Bundle ID 须与描述文件一致",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v85/Facet_0.4.0.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/bblg99oq.png",
-      "tintColor": "183327",
-      "size": 3953348,
-      "minimumOSVersion": "16.0"
     },
     {
       "name": "WQFiles",
@@ -227,23 +244,6 @@
       "tintColor": "000000",
       "size": 25364557,
       "minimumOSVersion": "26.0"
-    },
-    {
-      "name": "IPCC守卫",
-      "bundleIdentifier": "com.xiao.ipccwatch",
-      "type": 1,
-      "version": "5.4.0",
-      "versionDate": "2026-12-28T11:46:10Z",
-      "versionDescription": "IPCC守卫 5.4.0 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿）\n\n❶5.4.0 更新：独立5G大改版（首次向导，之后一屏操作）；独立5G、5GA助手、基带写入三路线合一不叠加；独立5G不换包、只写功能键，旧换包方案清干净；基带写入扩到 X80/C1/C1X/C2 机型自动识别；单卡双卡、QPE、MEP、普通卡分清，QPE 省电只卡1；同步上游 1.4.1，修复 74.0 打不了电话；一键先清后写，失败整单回滚；工具页按问题找，日志可收纳清空；修白底看不清字等多处 Bug\n❷监测：双卡分别盯信号、制式、移动数据，异常通知；锁定：独立5G、独立通话、免漫游、免+86，四开关默认全开，自动推荐一键锁定，也能手动选代码、美版18手动选包；工具：状态栏自定义、桌面小组件、配置文件管理、诊断报告、录音提示音静音\n❸支持 iOS 26–27.4，证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
-      "subtitle": "卡贴机信号监测与 IPCC 锁定",
-      "localizedDescription": "IPCC守卫 5.4.0 · 卡贴机专用工具，软件完全免费（群友大朗制作/投稿）\n\n❶5.4.0 更新：独立5G大改版（首次向导，之后一屏操作）；独立5G、5GA助手、基带写入三路线合一不叠加；独立5G不换包、只写功能键，旧换包方案清干净；基带写入扩到 X80/C1/C1X/C2 机型自动识别；单卡双卡、QPE、MEP、普通卡分清，QPE 省电只卡1；同步上游 1.4.1，修复 74.0 打不了电话；一键先清后写，失败整单回滚；工具页按问题找，日志可收纳清空；修白底看不清字等多处 Bug\n❷监测：双卡分别盯信号、制式、移动数据，异常通知；锁定：独立5G、独立通话、免漫游、免+86，四开关默认全开，自动推荐一键锁定，也能手动选代码、美版18手动选包；工具：状态栏自定义、桌面小组件、配置文件管理、诊断报告、录音提示音静音\n❸支持 iOS 26–27.4，证书自签，安装时选择 BundleID 安装；包内最低系统 iOS 17.0",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v78/IPCCWatch-5.4.0.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/qzz755dq.png",
-      "tintColor": "2F80ED",
-      "size": 5648227,
-      "minimumOSVersion": "17.0"
     },
     {
       "name": "lara-f2",
