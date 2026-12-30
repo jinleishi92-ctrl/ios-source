@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "软件降级 AppDowngrade",
+      "bundleIdentifier": "com.dengbai.appstore",
+      "type": 1,
+      "version": "1.0.1",
+      "versionDate": "2026-12-30T13:43:00Z",
+      "versionDescription": "软件降级 AppDowngrade 1.0.1 · 应用降级/指定版本安装工具（开源 github.com/DengBaiKJ/AppDowngrade）\n\n❶支持应用降级、选择版本直接安装，也支持未安装的应用直接安装\n❷频道标注：iOS 27.0–27.2.1 支持证书自签；基于 Terminus 内核项目，版本接口来自 iOSdump\n❸包内最低系统 iOS 27.0；老哥的 iOS 27.3.1 超出频道标注范围，未真机验证，使用前先备份重要数据",
+      "subtitle": "应用降级/指定版本安装",
+      "localizedDescription": "软件降级 AppDowngrade 1.0.1 · 应用降级/指定版本安装工具（开源 github.com/DengBaiKJ/AppDowngrade）\n\n❶支持应用降级、选择版本直接安装，也支持未安装的应用直接安装\n❷频道标注：iOS 27.0–27.2.1 支持证书自签；基于 Terminus 内核项目，版本接口来自 iOSdump\n❸包内最低系统 iOS 27.0；老哥的 iOS 27.3.1 超出频道标注范围，未真机验证，使用前先备份重要数据",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v95/AppDowngrade-1.0.1-unsigned.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/ufow2yxo.png",
+      "tintColor": "0A84FF",
+      "size": 2485156,
+      "minimumOSVersion": "27.0"
+    },
+    {
       "name": "LiveContainer+SideStore LP",
       "bundleIdentifier": "com.kdt.livecontainer",
       "type": 1,
