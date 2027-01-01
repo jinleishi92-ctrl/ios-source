@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "type": 1,
+      "version": "2.0.14-beta12",
+      "versionDate": "2027-01-01T17:43:19Z",
+      "versionDescription": "Cyanide 2.0.14-beta12（Terminus）· 基于 Terminus 内核漏洞的 iOS 系统定制工具（开源 kolbicz/Cyanide-terminus）\n\n❶Beta 12 更新：新增可独立使用的控制中心开关、120Hz 强制刷新及多项主屏自定义，并简化 tweak 重应用、扩展部分设备支持\n❷功能：Dock 图标数量、主屏幕列/行、隐藏图标标签、禁用资源库与图标飞入动画、双击锁定、禁用系统更新、状态栏温度、Powercuff 模拟热压力等\n❸仅支持 iOS 27.0–27.2.1（Terminus），27.3 及以上不支持（老哥 27.3.1 用不了）；包内最低系统 iOS 17.0，证书签名安装\n⚠️ 仍属高风险测试版，可能崩溃或重启；内核漏洞工具，使用有风险，自行承担",
+      "subtitle": "Terminus 内核漏洞系统定制工具",
+      "localizedDescription": "Cyanide 2.0.14-beta12（Terminus）· 基于 Terminus 内核漏洞的 iOS 系统定制工具（开源 kolbicz/Cyanide-terminus）\n\n❶Beta 12 更新：新增可独立使用的控制中心开关、120Hz 强制刷新及多项主屏自定义，并简化 tweak 重应用、扩展部分设备支持\n❷功能：Dock 图标数量、主屏幕列/行、隐藏图标标签、禁用资源库与图标飞入动画、双击锁定、禁用系统更新、状态栏温度、Powercuff 模拟热压力等\n❸仅支持 iOS 27.0–27.2.1（Terminus），27.3 及以上不支持（老哥 27.3.1 用不了）；包内最低系统 iOS 17.0，证书签名安装\n⚠️ 仍属高风险测试版，可能崩溃或重启；内核漏洞工具，使用有风险，自行承担",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v107/Cyanide-2.0.14-beta12.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/8u1sr1rx.png",
+      "tintColor": "00B8C4",
+      "size": 8547986,
+      "minimumOSVersion": "17.0"
+    },
+    {
       "name": "Dopamine RootHide 隐根多巴胺3",
       "bundleIdentifier": "com.opa334.Dopamine-roothide",
       "type": 1,
@@ -57,23 +74,6 @@
       "tintColor": "1E2A5A",
       "size": 4102203,
       "minimumOSVersion": "26.5"
-    },
-    {
-      "name": "Cyanide",
-      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-      "type": 1,
-      "version": "2.0.13-beta11",
-      "versionDate": "2027-01-01T05:42:20Z",
-      "versionDescription": "Cyanide 2.0.13-beta11（Terminus）· 基于 Terminus 内核漏洞的 iOS 系统定制工具（开源 kolbicz/Cyanide-terminus）\n\n❶Beta 11 更新：新增圆形图标，把 270 多种 iPad 机型/系统组合加入 Experimental 尝试范围（大多未经实机验证），SnowBoard Lite 改为一次性应用图标主题，移除 6 个常驻 tweak\n❷功能：Dock 图标数量、主屏幕列/行、隐藏图标标签、禁用资源库与图标飞入动画、双击锁定、禁用系统更新、状态栏温度、Powercuff 模拟热压力等\n❸仅支持 iOS 27.0–27.2.1（Terminus），27.3 及以上不支持（老哥 27.3.1 用不了）；iOS 17.0–18.7.1、26.0–26.0.1 请用 1.x 系列。包内最低系统 iOS 17.0，证书签名安装\n⚠️ 仍属高风险测试版，可能崩溃或重启；内核漏洞工具，使用有风险，自行承担",
-      "subtitle": "Terminus 内核漏洞系统定制工具",
-      "localizedDescription": "Cyanide 2.0.13-beta11（Terminus）· 基于 Terminus 内核漏洞的 iOS 系统定制工具（开源 kolbicz/Cyanide-terminus）\n\n❶Beta 11 更新：新增圆形图标，把 270 多种 iPad 机型/系统组合加入 Experimental 尝试范围（大多未经实机验证），SnowBoard Lite 改为一次性应用图标主题，移除 6 个常驻 tweak\n❷功能：Dock 图标数量、主屏幕列/行、隐藏图标标签、禁用资源库与图标飞入动画、双击锁定、禁用系统更新、状态栏温度、Powercuff 模拟热压力等\n❸仅支持 iOS 27.0–27.2.1（Terminus），27.3 及以上不支持（老哥 27.3.1 用不了）；iOS 17.0–18.7.1、26.0–26.0.1 请用 1.x 系列。包内最低系统 iOS 17.0，证书签名安装\n⚠️ 仍属高风险测试版，可能崩溃或重启；内核漏洞工具，使用有风险，自行承担",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v103/Cyanide-2.0.13-beta11.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/8u1sr1rx.png",
-      "tintColor": "00B8C4",
-      "size": 8439070,
-      "minimumOSVersion": "17.0"
     },
     {
       "name": "EncoreLite",
