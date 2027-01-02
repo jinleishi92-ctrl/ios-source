@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "Freeside 类巨魔商店",
+      "bundleIdentifier": "com.freeside.app",
+      "type": 1,
+      "version": "1.0.2",
+      "versionDate": "2027-01-02T15:43:47Z",
+      "versionDescription": "Freeside 1.0.2 · iOS 27 类巨魔商店，本地签名安装工具（开源 enzoreael/freeside，频道折腾实验室转自作者官方发布页）\n\n❶基于 lara-f2 / lara-nonce 内核读写，免费 Apple ID 签名；Device Access 生效期间不限安装数量、免 7 天续签，手机端直接签名/安装/更新 IPA，可改名称、图标、Bundle ID 多开，可注入 dylib/deb，内置 AltStore、SideStore 等源\n❷1.0.2 更新：一个 Freeside 描述文件默认签所有 App、新证书后自动刷新描述文件；其他侧载工具用了不同证书会明确警告；库图标更新/重启后保留；错误提示更清楚\n❸支持 A12+、iOS 27.0.1–27.2.1，需开开发者模式；首次安装仍需自行签名侧载，重启或强关后要重新开启 Device Access。作者仅验证 iPhone 13 Pro（iOS 27.0.1），其他机型/版本实验阶段、已有多款反馈失败，老哥 iPhone 17 Pro · iOS 27.3.1 不在支持范围，先收着别在主力机试\n⚠️ 内核漏洞利用类工具，安装前备份重要数据，风险自行承担；官方发布页：https://github.com/enzoreael/freeside/releases/tag/v1.0.2",
+      "subtitle": "iOS 27.0.1–27.2.1 本地签名·免续签",
+      "localizedDescription": "Freeside 1.0.2 · iOS 27 类巨魔商店，本地签名安装工具（开源 enzoreael/freeside，频道折腾实验室转自作者官方发布页）\n\n❶基于 lara-f2 / lara-nonce 内核读写，免费 Apple ID 签名；Device Access 生效期间不限安装数量、免 7 天续签，手机端直接签名/安装/更新 IPA，可改名称、图标、Bundle ID 多开，可注入 dylib/deb，内置 AltStore、SideStore 等源\n❷1.0.2 更新：一个 Freeside 描述文件默认签所有 App、新证书后自动刷新描述文件；其他侧载工具用了不同证书会明确警告；库图标更新/重启后保留；错误提示更清楚\n❸支持 A12+、iOS 27.0.1–27.2.1，需开开发者模式；首次安装仍需自行签名侧载，重启或强关后要重新开启 Device Access。作者仅验证 iPhone 13 Pro（iOS 27.0.1），其他机型/版本实验阶段、已有多款反馈失败，老哥 iPhone 17 Pro · iOS 27.3.1 不在支持范围，先收着别在主力机试\n⚠️ 内核漏洞利用类工具，安装前备份重要数据，风险自行承担；官方发布页：https://github.com/enzoreael/freeside/releases/tag/v1.0.2",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v111/Freeside-1.0.2.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/byf5hj4p.png",
+      "tintColor": "1B6AC9",
+      "size": 8600553,
+      "minimumOSVersion": "26.0"
+    },
+    {
       "name": "TS Installer 巨魔安装器",
       "bundleIdentifier": "com.little34306xd.ctprobe",
       "type": 1,
