@@ -144,23 +144,6 @@
       "minimumOSVersion": "16.0"
     },
     {
-      "name": "WCLab",
-      "bundleIdentifier": "com.huami.wclab",
-      "type": 1,
-      "version": "2.0.6",
-      "versionDate": "2026-12-31T09:43:10Z",
-      "versionDescription": "WCLab 2.0.6 · 微信实验室，给微信换彩蛋、换启动图的小工具（huamidev）\n\n❶2.0.6 更新：实验配置新增「恢复官方配置」——灰度改乱后一键删除微信下发的实验缓存让微信重新拉取，删除前自动备份、免打扰设置不受影响；操作前请先彻底退出微信，重新下发时间由微信服务器决定\n❷聊天彩蛋可自定义：关键词、有效期、掉落图片、数量和动画样式\n❸包内最低系统 iOS 16.0；证书签名或巨魔安装",
-      "subtitle": "微信实验室：彩蛋、启动图、备份",
-      "localizedDescription": "WCLab 2.0.6 · 微信实验室，给微信换彩蛋、换启动图的小工具（huamidev）\n\n❶2.0.6 更新：实验配置新增「恢复官方配置」——灰度改乱后一键删除微信下发的实验缓存让微信重新拉取，删除前自动备份、免打扰设置不受影响；操作前请先彻底退出微信，重新下发时间由微信服务器决定\n❷聊天彩蛋可自定义：关键词、有效期、掉落图片、数量和动画样式\n❸包内最低系统 iOS 16.0；证书签名或巨魔安装",
-      "lock": 0,
-      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v100/WCLab_2.0.6.ipa",
-      "isLanZouCloud": 0,
-      "iconURL": "https://pomf2.lain.la/f/v8b4jpkx.png",
-      "tintColor": "183327",
-      "size": 1164982,
-      "minimumOSVersion": "16.0"
-    },
-    {
       "name": "Regitela 监督模式",
       "bundleIdentifier": "com.ichitaso.regitela",
       "type": 1,
