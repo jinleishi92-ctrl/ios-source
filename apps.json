@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "TrollStore 3 巨魔商店",
+      "bundleIdentifier": "com.opa334.TrollStore",
+      "type": 1,
+      "version": "3.2.0",
+      "versionDate": "2027-01-02T11:42:45Z",
+      "versionDescription": "TrollStore 3.2.0 · 首个支持 iOS 26 非越狱安装的巨魔商店版本（开源 owngoal-dev/TrollStore3，频道转自秋名山巨魔俱乐部）\n\n❶支持范围很窄：仅无 TXM 设备——iPhone SE 2 / 11 系列 / 12 系列（A13/A14）及部分旧 iPad，系统 iOS 26.0–26.6.x；A15 及更新机型、iOS 26.7+、iOS 27 均不支持，老哥 iPhone 17 Pro · iOS 27.3.1 用不了，先收着\n❷非越狱安装不用证书签名：需电脑下载官方 TrollStoreInstaller_NonJB_320.zip，经 USB 用 mobilebackup2 漏洞把 helper 写入 Tips 后在手机上点 Install TrollStore；本源里的 IPA 是官方 TrollStore_320.ipa 存档（SHA-256 与官方发布页一致），不要用全能签/证书重签安装，重签会破坏其 CoreTrust 签名\n❸已越狱的无 TXM 设备可用官方 TrollStoreInstaller_JB.ipa（同样不要重签）\n⚠️ 漏洞利用类工具，安装前备份重要数据，风险自行承担；官方发布页：https://github.com/owngoal-dev/TrollStore3/releases/tag/3.2.0",
+      "subtitle": "iOS 26 巨魔商店（仅 A13/A14 · 勿重签）",
+      "localizedDescription": "TrollStore 3.2.0 · 首个支持 iOS 26 非越狱安装的巨魔商店版本（开源 owngoal-dev/TrollStore3，频道转自秋名山巨魔俱乐部）\n\n❶支持范围很窄：仅无 TXM 设备——iPhone SE 2 / 11 系列 / 12 系列（A13/A14）及部分旧 iPad，系统 iOS 26.0–26.6.x；A15 及更新机型、iOS 26.7+、iOS 27 均不支持，老哥 iPhone 17 Pro · iOS 27.3.1 用不了，先收着\n❷非越狱安装不用证书签名：需电脑下载官方 TrollStoreInstaller_NonJB_320.zip，经 USB 用 mobilebackup2 漏洞把 helper 写入 Tips 后在手机上点 Install TrollStore；本源里的 IPA 是官方 TrollStore_320.ipa 存档（SHA-256 与官方发布页一致），不要用全能签/证书重签安装，重签会破坏其 CoreTrust 签名\n❸已越狱的无 TXM 设备可用官方 TrollStoreInstaller_JB.ipa（同样不要重签）\n⚠️ 漏洞利用类工具，安装前备份重要数据，风险自行承担；官方发布页：https://github.com/owngoal-dev/TrollStore3/releases/tag/3.2.0",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v109/TrollStore-3.2.0.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/4uyae4rk.png",
+      "tintColor": "1B6AC9",
+      "size": 5569623,
+      "minimumOSVersion": "26.0"
+    },
+    {
       "name": "Cyanide",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "type": 1,
