@@ -8,6 +8,23 @@
   "unlockURL": "",
   "apps": [
     {
+      "name": "TS Installer 巨魔安装器",
+      "bundleIdentifier": "com.little34306xd.ctprobe",
+      "type": 1,
+      "version": "1.0",
+      "versionDate": "2027-01-02T13:43:53Z",
+      "versionDescription": "TS Installer 1.0 · TrollStore 安装器（开源 34306/TrollStore3-Installer，频道🔥搞机乐园🔥/折腾实验室转自作者官方发布页）\n\n❶支持 iOS 26.4–26.7.x：单个侧载 App + 一张临时描述文件即可在手机上装 TrollStore，侧载后不用电脑；作者实测 iPhone SE 2（26.7.1）与 26.6 虚拟机\n❷iOS 26.0–26.3.1 会 panic 不要装；iOS 27.0+ 已被苹果修复，老哥 iPhone 17 Pro · iOS 27.3.1 用不了，先收着\n❸用法：侧载本 IPA 后在设置里信任证书，打开 TS Installer 按四步走（下载描述文件→安装→等几秒→移除），描述文件只是关相机权限\n⚠️ 漏洞利用类工具，安装前备份重要数据，风险自行承担；官方发布页：https://github.com/34306/TrollStore3-Installer/releases/tag/1.0",
+      "subtitle": "iOS 26.4–26.7.x 装巨魔（免电脑）",
+      "localizedDescription": "TS Installer 1.0 · TrollStore 安装器（开源 34306/TrollStore3-Installer，频道🔥搞机乐园🔥/折腾实验室转自作者官方发布页）\n\n❶支持 iOS 26.4–26.7.x：单个侧载 App + 一张临时描述文件即可在手机上装 TrollStore，侧载后不用电脑；作者实测 iPhone SE 2（26.7.1）与 26.6 虚拟机\n❷iOS 26.0–26.3.1 会 panic 不要装；iOS 27.0+ 已被苹果修复，老哥 iPhone 17 Pro · iOS 27.3.1 用不了，先收着\n❸用法：侧载本 IPA 后在设置里信任证书，打开 TS Installer 按四步走（下载描述文件→安装→等几秒→移除），描述文件只是关相机权限\n⚠️ 漏洞利用类工具，安装前备份重要数据，风险自行承担；官方发布页：https://github.com/34306/TrollStore3-Installer/releases/tag/1.0",
+      "lock": 0,
+      "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v110/TrollStore-Installer-1.0.ipa",
+      "isLanZouCloud": 0,
+      "iconURL": "https://pomf2.lain.la/f/ms5iaaf7.png",
+      "tintColor": "1B6AC9",
+      "size": 4453130,
+      "minimumOSVersion": "15.0"
+    },
+    {
       "name": "TrollStore 3 巨魔商店",
       "bundleIdentifier": "com.opa334.TrollStore",
       "type": 1,
